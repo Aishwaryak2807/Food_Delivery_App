@@ -1,0 +1,25 @@
+{
+  "@@locale": "ta",
+  "selectLanguage": "மொழியை தேர்வு செய்யவும்",
+  "chooseLanguageMessage": "தயவுசெய்து உங்கள் மொழியைத் தேர்வு செய்யவும்",
+  "demoTitle": "டெமோ தலைப்பு",
+  "demoParagraph": "இது ஒரு டெமோ பதிவாகும்.",
+  "specialOffers": "சிறப்பு சலுகைகள் 🎉",
+  "cookiesTitle": "அன்புடன் செய்யப்பட்ட குக்கீஸ்",
+"cookiesSubtitle": "குக்கீஸ்",
+"cookiesDescription": "சாக்லேட், பருப்பு மற்றும் வனில்லா நறுமணத்தின் கலவை...",
+"cookiesDiscount": "50% தள்ளுபடி",
+"chocoTitle": "சாக்லேட்டின் உலகம்",
+"chocoSubtitle": "சாக்லேட் கேக்",
+"chocoDescription": "மென்மையானதும் ருசியான அடுக்குகளுடன் எங்கள் சாக்லேட் கேக்...",
+"chocoDiscount": "30% தள்ளுபடி",
+"tartsTitle": "புதியதும் ருசியான இனிப்புகள்",
+"tartsSubtitle": "பழ டார்ட்ஸ்",
+"tartsDescription": "எங்கள் இனிப்புகளின் ஒவ்வொரு கடியிலும் தனித்துவமான சுவைகளின் கலவை...",
+"tartsDiscount": "40% தள்ளுபடி",
+"donutTitle": "எங்கள் டோனட்ஸ், ஒவ்வொரு கடியிலும் அன்பு",
+"donutSubtitle": "சுவையான டோனட்ஸ்",
+"donutDescription": "அழகான பெட்டிகளிலும் சுவையான சுவைகளிலும்...",
+"donutDiscount": "20% தள்ளுபடி"
+
+}

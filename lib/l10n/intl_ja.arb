@@ -1,0 +1,9 @@
+{
+  "@@locale": "ja",
+  "selectLanguage": "言語を選択",
+  "chooseLanguageMessage": "ドロップダウンから言語を選択してください",
+  "demoTitle": "デモタイトル",
+  "demoParagraph": "これは日本語のサンプル段落です。",
+  "specialOffers": "特別オファー"
+
+}

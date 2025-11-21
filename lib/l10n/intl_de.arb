@@ -1,0 +1,9 @@
+{
+  "@@locale": "de",
+  "selectLanguage": "Sprache auswählen",
+  "chooseLanguageMessage": "Wählen Sie eine Sprache aus der Dropdown-Liste",
+  "demoTitle": "Demo-Titel",
+  "demoParagraph": "Dies ist ein Beispielabsatz auf Deutsch.",
+  "specialOffers": "Sonderangebot 🎉"
+
+}
